@@ -26,17 +26,39 @@
         ]
     },
     {
+        "title": "RoboVerify: A Self-Verification Harness for Agentic Robotics",
+        "authors": "Liu<sup class=\"author-mark\">✧</sup>, Kwok<sup class=\"author-mark\">✧</sup>, Hong, Pabon, <strong>Dao</strong>, Cao, Gao, Choi, Mirhoseini, Guibas, Pavone",
+        "category": "Robot Learning & Embodied AI",
+        "venue": "Under Review",
+        "year": "2026",
+        "image": "images/roboverify.png",
+        "links": [
+            {
+                "name": "arXiv",
+                "url": "https://arxiv.org/abs/2611.40769"
+            },
+            {
+                "name": "Project Page",
+                "url": "https://roboverify.github.io/"
+            }
+        ]
+    },
+    {
         "title": "SLIDERS: Systematic Reviews via Automated Evidence Synthesis and Reconciliation",
         "authors": "Joshi, Shethia, <strong>Dao</strong>, Lam",
         "category": "Learning Representations",
         "venue": "NeurIPS 2026",
         "_medium": "Poster",
         "year": "2026",
-        "image": "images/contexts.png",
+        "image": "images/sliders-figure3.png",
         "links": [
             {
                 "name": "arXiv",
                 "url": "https://arxiv.org/abs/2604.22294"
+            },
+            {
+                "name": "Project Page",
+                "url": "https://sliders.genie.stanford.edu/"
             }
         ]
     },
@@ -50,8 +72,8 @@
         "image": "images/governorvla.png",
         "links": [
             {
-                "name": "PDF",
-                "url": "https://openreview.net/pdf?id=tgZFh6O1xW"
+                "name": "OpenReview",
+                "url": "https://openreview.net/forum?id=tgZFh6O1xW"
             }
         ]
     },
