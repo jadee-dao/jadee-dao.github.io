@@ -1,5 +1,24 @@
 [
     {
+        "title": "Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems",
+        "authors": "Ganai<sup class=\"author-mark\">✧</sup>, <strong>Dao</strong><sup class=\"author-mark\">✧</sup>, Holt, Verma, Alora, Bosagh Zadeh, Barrett, Pavone",
+        "category": "Robot Learning & Embodied AI",
+        "venue": "In Submission",
+        "medium": "Preprint",
+        "year": "2026",
+        "image": "images/safety-handshakes.png",
+        "links": [
+            {
+                "name": "arXiv",
+                "url": "https://arxiv.org/abs/2612.27056"
+            },
+            {
+                "name": "Project Page",
+                "url": "https://safety-handshakes.github.io/"
+            }
+        ]
+    },
+    {
         "title": "DIRECT: When and Where Should You Allocate Test-Time Compute in Embodied Planners?",
         "authors": "<strong>Dao</strong><sup class=\"author-mark\">✧</sup>, Ganai<sup class=\"author-mark\">✧</sup>, Abukhadra, Sridhar, Nasr Azadani, Luo, Barrett, Wu, Finn, Pavone",
         "category": "Robot Learning & Embodied AI",
